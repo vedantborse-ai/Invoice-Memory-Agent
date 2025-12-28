@@ -1,0 +1,13 @@
+[
+  {
+    "invoiceId": "INV-2024-001",
+    "vendor": "Supplier GmbH",
+    "corrections": [
+      {
+        "field": "serviceDate",
+        "reason": "Leistungsdatum found in raw text"
+      }
+    ],
+    "finalDecision": "approved"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "invoice-memory-agent",
+  "version": "1.0.0",
+  "description": "## Overview This project implements a **memory-driven learning layer** for invoice automation. The system learns from human corrections and applies past learnings to future invoices to reduce manual review.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}

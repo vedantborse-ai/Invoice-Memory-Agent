@@ -1,0 +1,5 @@
+node_modules/
+memory.db
+*.mp4
+*.webm
+.env
